@@ -1,0 +1,122 @@
+{
+  "machine": [
+    {
+      "id": "m1",
+      "unit": "old",
+      "kind": "blade-on",
+      "boot": "o",
+      "distance": [
+        20,
+        26
+      ],
+      "route": "rL"
+    },
+    {
+      "id": "m2",
+      "unit": "new",
+      "kind": "patch",
+      "boot": "n",
+      "covers": [
+        "throat",
+        "right"
+      ],
+      "at": 19
+    },
+    {
+      "id": "m0",
+      "unit": "old",
+      "kind": "blade-off",
+      "boot": "o",
+      "distance": [
+        18,
+        19
+      ],
+      "route": "rL"
+    }
+  ],
+  "survey": [
+    {
+      "route": "rL",
+      "sectors": [
+        "left"
+      ]
+    }
+  ],
+  "divider": [
+    {
+      "id": "p1",
+      "kind": "placed",
+      "blocks": "north-to-left",
+      "at": 18
+    },
+    {
+      "id": "p2",
+      "kind": "placed",
+      "blocks": "right-to-left",
+      "at": 19
+    }
+  ],
+  "skates": [
+    {
+      "id": "s1",
+      "kind": "passed",
+      "route": "north-to-left",
+      "sectors": [
+        "left",
+        "throat"
+      ],
+      "at": 15
+    },
+    {
+      "id": "s2",
+      "kind": "passed",
+      "route": "west-to-practice",
+      "sectors": [
+        "practice"
+      ],
+      "at": 22
+    }
+  ],
+  "lessons": [
+    {
+      "id": "L",
+      "kind": "received",
+      "zone": "left",
+      "at": 16
+    },
+    {
+      "id": "R",
+      "kind": "asked",
+      "zone": "left",
+      "at": 20
+    },
+    {
+      "id": "N",
+      "kind": "asked",
+      "zone": "practice",
+      "at": 21
+    }
+  ],
+  "routes": [
+    {
+      "id": "north-to-left",
+      "sectors": [
+        "left",
+        "throat"
+      ]
+    },
+    {
+      "id": "west-to-practice",
+      "sectors": [
+        "practice"
+      ]
+    }
+  ],
+  "resurface": [
+    {
+      "kind": "entry-request",
+      "zone": "throat",
+      "at": 21
+    }
+  ]
+}
