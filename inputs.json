@@ -32,6 +32,16 @@
         19
       ],
       "route": "rL"
+    },
+    {
+      "id": "m3",
+      "unit": "new",
+      "kind": "plan-start",
+      "boot": "n",
+      "covers": [
+        "throat"
+      ],
+      "at": 24
     }
   ],
   "survey": [
@@ -110,6 +120,13 @@
       "sectors": [
         "practice"
       ]
+    },
+    {
+      "id": "east-to-left",
+      "sectors": [
+        "left",
+        "side-gate"
+      ]
     }
   ],
   "resurface": [
@@ -117,6 +134,114 @@
       "kind": "entry-request",
       "zone": "throat",
       "at": 21
+    }
+  ],
+  "limits": [
+    {
+      "id": "route-wide",
+      "route": "north-to-left",
+      "maxPupils": 12
+    },
+    {
+      "id": "route-narrow",
+      "route": "east-to-left",
+      "maxPupils": 5
+    }
+  ],
+  "handoverRequests": [
+    {
+      "id": "r1",
+      "lesson": "L",
+      "count": 5,
+      "acceptedRoute": "north-to-left",
+      "acceptsReroute": true,
+      "latestAt": 24
+    },
+    {
+      "id": "r2",
+      "lesson": "R",
+      "count": 8,
+      "requestedRoute": "north-to-left",
+      "acceptsReroute": false,
+      "latestAt": 28
+    }
+  ],
+  "replays": [
+    {
+      "case": "reroute-and-maintain",
+      "after": [
+        {
+          "kind": "divider-removed",
+          "blocks": "east-to-left",
+          "at": 22
+        },
+        {
+          "kind": "passed",
+          "route": "east-to-left",
+          "sectors": [
+            "left",
+            "side-gate"
+          ],
+          "at": 23
+        },
+        {
+          "kind": "lesson-rerouted",
+          "lesson": "L",
+          "route": "east-to-left",
+          "at": 23
+        },
+        {
+          "kind": "resurface-entered",
+          "zone": "throat",
+          "at": 24
+        },
+        {
+          "kind": "resurface-released",
+          "zone": "throat",
+          "at": 28
+        },
+        {
+          "kind": "new-route-inspection",
+          "route": "north-to-left",
+          "at": 29
+        }
+      ]
+    },
+    {
+      "case": "retain-wide-route",
+      "after": [
+        {
+          "kind": "resurface-postponed",
+          "zone": "throat",
+          "at": 22
+        },
+        {
+          "kind": "divider-removed",
+          "blocks": "north-to-left",
+          "at": 22
+        },
+        {
+          "kind": "passed",
+          "route": "north-to-left",
+          "sectors": [
+            "left",
+            "throat"
+          ],
+          "at": 23
+        },
+        {
+          "kind": "lesson-taken",
+          "lesson": "L",
+          "route": "north-to-left",
+          "at": 23
+        },
+        {
+          "kind": "lesson-taken",
+          "lesson": "R",
+          "route": "north-to-left",
+          "at": 28
+        }
+      ]
     }
   ]
 }
